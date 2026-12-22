@@ -9,7 +9,7 @@ it also includes a battery and bluetooth/wired modes (bluetooth functionality wi
 # Features:
 - OLED SCREEN POWERED BY LVGL
 - Metal Dial for volume and media control
-- 4 cherry blue keys
+- 4 GATERON Milky Blue Switchs
 - swappable MCU
 
 # FREECAD MODEL:
