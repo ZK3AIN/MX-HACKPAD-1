@@ -52,3 +52,5 @@ All can be reprogrammed later\
 ### Full source code:
 https://github.com/ZK3AIN/zmk-config
 
+# Bill of Materials (BOM)
+The full Bill of Materials is available in [BOM.csv](./BOM.csv).
