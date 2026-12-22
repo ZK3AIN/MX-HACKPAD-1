@@ -48,4 +48,6 @@ Key 4: ENTER
 Rotary Encoder Rotate: Volume Up/Down
 Rotary Encoder Click: Toggle Mute
 
+### Full source code:
+https://github.com/ZK3AIN/zmk-config
 
