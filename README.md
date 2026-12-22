@@ -4,7 +4,7 @@
 A 4 button Macropad with a rotary encoder and a 0.91" OLED screen to be used with my Huion H580x drawing board.
 
 it uses zmk firmware.
-it also includes a battery and bluetooth/wired modes (bluetooth is not functional at the moment, more on that later)
+it also includes a battery and bluetooth/wired modes (bluetooth functionality will be added in a future firmware update, that why a battery is included in the BOM)
 
 # Features:
 - OLED SCREEN POWERED BY LVGL
@@ -13,7 +13,7 @@ it also includes a battery and bluetooth/wired modes (bluetooth is not functiona
 - swappable MCU
 
 # FREECAD MODEL:
-it is made of a 2 part design (top + bottom) screwed together by 4 2.5' screws
+it is made of a 2 part design (top + bottom) screwed together by 4 M2.5 screws
 
 <img width="854" height="638" alt="Screenshot From 2026-12-22 11-04-08" src="https://github.com/user-attachments/assets/1057cfae-b03b-474a-813e-f9d18f06c7d2" />
 
@@ -47,3 +47,5 @@ Key 3: Ctrl + Z
 Key 4: ENTER
 Rotary Encoder Rotate: Volume Up/Down
 Rotary Encoder Click: Toggle Mute
+
+
