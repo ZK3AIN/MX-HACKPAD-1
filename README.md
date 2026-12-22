@@ -54,3 +54,6 @@ https://github.com/ZK3AIN/zmk-config
 
 # Bill of Materials (BOM)
 The full Bill of Materials is available in [BOM.csv](./BOM.csv).
+
+## AI Disclosure:
+During this project, I used AI to assist in writing firmware and how to use FREECAD and Kicad.
