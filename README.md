@@ -7,7 +7,7 @@ it uses zmk firmware using LVGL to power the display.\
 it also includes a battery and bluetooth/wired modes (bluetooth functionality will be added in a future firmware update, that why a battery is included in the BOM)
 
 # Features:
-- OLED SCREEN POWERED BY LVGL
+- OLED screen  
 - Metal Dial for volume and media control
 - 4 GATERON Milky Blue Switchs
 - swappable MCU
