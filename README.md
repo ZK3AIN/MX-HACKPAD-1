@@ -17,6 +17,8 @@ it is made of a 2 part design (top + bottm) screwed together by 4 2.5' screws
 
 <img width="854" height="638" alt="Screenshot From 2026-12-22 11-04-08" src="https://github.com/user-attachments/assets/1057cfae-b03b-474a-813e-f9d18f06c7d2" />
 
+
 <img width="854" height="638" alt="Screenshot From 2026-12-22 11-02-53" src="https://github.com/user-attachments/assets/e9a2c82a-ca97-4a88-8a2d-73bb28d6123a" />
+
 
 <img width="854" height="638" alt="Screenshot From 2026-12-22 11-02-11" src="https://github.com/user-attachments/assets/55f6cf09-c6aa-447c-ba5c-585999f54eeb" />
