@@ -3,7 +3,7 @@
 
 A 4 button Macropad with a rotary encoder and a 0.91" OLED screen to be used with my Huion H580x drawing board.
 
-it uses zmk firmware.
+it uses zmk firmware using LVGL to power the display.\
 it also includes a battery and bluetooth/wired modes (bluetooth functionality will be added in a future firmware update, that why a battery is included in the BOM)
 
 # Features:
