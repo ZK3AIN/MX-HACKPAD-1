@@ -41,8 +41,8 @@ Custom designed 2 layer PCB
 MxHackpad uses ZMK firmware. 
 Its my first time writing firmware so it took the most time of the whole project.
 
-Key 1: Ctrl + C
-Key 2: Ctrl + V
+Key 1: Ctrl + C \
+Key 2: Ctrl + V \\
 Key 3: Ctrl + Z
 Key 4: ENTER
 Rotary Encoder Rotate: Volume Up/Down
