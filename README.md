@@ -12,7 +12,7 @@ it also includes a battery and bluetooth/wired modes (bluetooth is not functiona
 - 4 cherry blue keys
 - swappable MCU
 
-# CAD MODEL:
+# FREECAD MODEL:
 it is made of a 2 part design (top + bottom) screwed together by 4 2.5' screws
 
 <img width="854" height="638" alt="Screenshot From 2026-12-22 11-04-08" src="https://github.com/user-attachments/assets/1057cfae-b03b-474a-813e-f9d18f06c7d2" />
@@ -36,3 +36,14 @@ Custom designed 2 layer PCB
 
 <img width="964" height="823" alt="Screenshot From 2026-12-22 11-23-32" src="https://github.com/user-attachments/assets/0aa71242-0c57-468e-a4b7-f04736616322" />
 
+
+# FIRMWARE
+MxHackpad uses ZMK firmware. 
+Its my first time writing firmware so it took the most time of the whole project.
+
+Key 1: Ctrl + C
+Key 2: Ctrl + V
+Key 3: Ctrl + Z
+Key 4: ENTER
+Rotary Encoder Rotate: Volume Up/Down
+Rotary Encoder Click: Toggle Mute
