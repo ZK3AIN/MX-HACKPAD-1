@@ -25,3 +25,14 @@ it is made of a 2 part design (top + bottom) screwed together by 4 2.5' screws
 
 
 # KICAD:
+Custom designed 2 layer PCB 
+
+
+<img width="1266" height="716" alt="Screenshot From 2026-12-22 11-22-00" src="https://github.com/user-attachments/assets/468cb21d-2267-43ae-920f-fabd15771cb9" />
+
+<img width="1013" height="870" alt="Screenshot From 2026-12-22 11-22-48" src="https://github.com/user-attachments/assets/68b3d9c8-4030-4d0c-96f4-cd82778d19f7" />
+
+<img width="1052" height="902" alt="Screenshot From 2026-12-22 11-23-04" src="https://github.com/user-attachments/assets/82defab9-32e4-43f5-b8b6-43b24cb24e1a" />
+
+<img width="964" height="823" alt="Screenshot From 2026-12-22 11-23-32" src="https://github.com/user-attachments/assets/0aa71242-0c57-468e-a4b7-f04736616322" />
+
