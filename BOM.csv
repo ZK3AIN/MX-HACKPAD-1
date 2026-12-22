@@ -1,18 +1,21 @@
 Part,Type,Quantity,Unit price (MYR),Line total (MYR),Link,Vendor,Funding,Notes,Designators,Description,Links
-100nF,Local store,2,0.05,0.10,,,Grant,local,Capacitors,"C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor",N/A
-1N5819,Local store,1,0.10,0.10,,,Grant,local,Diode,"Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=5.2*2.7mm^2",N/A
-Conn_01x02_Pin,Part,1,0.30,0.30,,,Grant,MakerHub,J_CHG1,"Through hole straight pin header, 1x02, 2.54mm pitch, single row",N/A
-Conn_01x04_Pin,Part,1,0.30,0.30,,,Grant,MakerHub,J_OLED1,"Through hole straight socket strip, 1x04, 2.54mm pitch, single row",N/A
-Power switch,Part,1,0.70,0.70,,,Grant,MakerHub,Power switch,"Through hole straight pin header, 1x02, 2.54mm pitch, single row",N/A
-Conn_01x22_Pin,Part,2,0.50,1.00,,,Grant,MakerHub,Female pin sockets,"Through hole straight socket strip, 1x22, 2.54mm pitch, single row",N/A
-10K,Part,2,0.05,0.10,,,Already own,Already own,Resistors,"Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2,",N/A
-SW_Push,Part,4,0.85,3.40,https://shopee.com.my/product/1040892756/22578810797,,Grant,Shoppe,Mx switches,GATERON Milky Blue Switchs,https://shopee.com.my/product/1040892756/22578810797
-RotaryEncoder_Switch,Part,1,3.40,3.40,,,Grant,MakerHub,Rotary encoder,"rotary encoder, EC11 with switch, vertical shaft",N/A
-ESP32-S3 N16R8,Part,1,18.10,18.10,https://www.aliexpress.com/item/1005013033169318.html,,Grant,Aliexpress,MCU,ESP32-S3 Development Board DevKitC-1 N8R2 N16R8 WiFi BT Module 44Pin Type-C USB ESP32-S3,https://www.aliexpress.com/item/1005013033169318.html
-3.7v Li-PO 800mAh,Part,1,3.80,3.80,https://shopee.com.my/product/233144497/55418310517,,Grant,Shoppe,Battery,,https://shopee.com.my/product/233144497/55418310517
-JST PH 2.0,Part,2,2.40,4.80,https://shopee.com.my/product/59288471/18192906688,,Grant,Shoppe,JST PH 2.0,,https://shopee.com.my/product/59288471/18192906688
-Knob,Part,1,4.50,4.50,https://shopee.com.my/product/44383688/2032992197,,Grant,Shoppe,Knob,,https://shopee.com.my/product/44383688/2032992197
-PCB,PCB,1,,8.00,,,Grant,,PCB,2 layer custom designed MxHackpad pcb,
-shipping for PCB,Shipping,1,,,,,Grant,,shipping for PCB,,
-Total,,,,48.60,,,,,,,
-Grant total,,,,48.50,,,,,,,
+100nF,Local store,2,0.05,0.10,,Local store,Paying myself,,Capacitors,"C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor",
+1N5819,Local store,1,0.10,0.10,,Local store,Paying myself,,Diode,"Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=5.2*2.7mm^2",
+Conn_01x02_Pin,Part,1,0.30,0.30,,MakerHub,Grant,,J_CHG1,"Through hole straight pin header, 1x02, 2.54mm pitch, single row",
+Conn_01x04_Pin,Part,1,0.30,0.30,,MakerHub,Grant,,J_OLED1,"Through hole straight socket strip, 1x04, 2.54mm pitch, single row",
+Power switch,Part,1,0.70,0.70,,MakerHub,Grant,,Power switch,"Through hole straight pin header, 1x02, 2.54mm pitch, single row",
+Conn_01x22_Pin,Part,2,0.50,1.00,,MakerHub,Grant,,Female pin sockets,"Through hole straight socket strip, 1x22, 2.54mm pitch, single row",
+10K resistor,Part,2,0.05,0.10,,Already own,Paying myself,,Resistors,"Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2,",
+GATERON Milky Blue Switchs,Part,4,0.85,3.40,https://shopee.com.my/product/1040892756/22578810797,Shopee,Grant,,Mx switches,GATERON Milky Blue Switchs,https://shopee.com.my/product/1040892756/22578810797
+RotaryEncoder_Switch,Part,1,3.40,3.40,,MakerHub,Grant,,Rotary encoder,"rotary encoder, EC11 with switch, vertical shaft",
+ESP32-S3 N16R8,Part,1,18.10,18.10,https://www.aliexpress.com/item/1005013033169318.html,AliExpress,Paying myself,,MCU,ESP32-S3 Development Board DevKitC-1 N8R2 N16R8 WiFi BT Module 44Pin Type-C USB ESP32-S3,https://www.aliexpress.com/item/1005013033169318.html
+3.7v Li-PO 800mAh,Part,1,3.80,3.80,https://shopee.com.my/product/233144497/55418310517,Shopee,Grant,,Battery,Included for planned Bluetooth firmware update ,https://shopee.com.my/product/233144497/55418310517
+JST PH 2.0,Part,2,2.40,4.80,https://shopee.com.my/product/59288471/18192906688,Shopee,Grant,,JST PH 2.0,,https://shopee.com.my/product/59288471/18192906688
+Knob,Part,1,4.50,4.50,https://shopee.com.my/product/44383688/2032992197,Shopee,Grant,,Knob,,https://shopee.com.my/product/44383688/2032992197
+PCB,PCB,1,,8.00,,TBD,Grant,,PCB,2 layer custom designed MxHackpad pcb,
+shipping for PCB,Shipping,1,,0.00,,TBD,Grant,TBD - update with actual shipping cost,shipping for PCB,,
+M2.5 screws,Part,4,0.02,0.08,,Already own,Paying myself,,,,
+"0.91"" SSD1306 OLED Display",Part,1,13.85,13.85,,MakerHub,Grant,,OLED1,"I2C 0.91"" OLED display powered by LVGL",
+Keycaps,Part,4,,,,TBD,Grant,,,,
+Total,,,,62.53,,,,,,,
+Grant total,,,,44.05,,,,,,,
