@@ -15,13 +15,12 @@ it also includes a battery and bluetooth/wired modes (bluetooth functionality wi
 # FREECAD MODEL:
 it is made of a 2 part design (top + bottom) screwed together by 4 M2.5 screws
 
-<img width="854" height="638" alt="Screenshot From 2026-12-22 11-04-08" src="https://github.com/user-attachments/assets/1057cfae-b03b-474a-813e-f9d18f06c7d2" />
 
+<img width="1166" height="815" alt="Screenshot From 2026-12-24 21-04-19" src="https://github.com/user-attachments/assets/db480069-c3e0-430d-a8a7-6caeec497876" />
 
-<img width="854" height="638" alt="Screenshot From 2026-12-22 11-02-53" src="https://github.com/user-attachments/assets/e9a2c82a-ca97-4a88-8a2d-73bb28d6123a" />
+<img width="1166" height="815" alt="Screenshot From 2026-12-24 21-03-34" src="https://github.com/user-attachments/assets/2c7e76a6-09ce-4175-8206-c07ca4ef71c1" />
 
-
-<img width="854" height="638" alt="Screenshot From 2026-12-22 11-02-11" src="https://github.com/user-attachments/assets/55f6cf09-c6aa-447c-ba5c-585999f54eeb" />
+<img width="1325" height="830" alt="Screenshot From 2026-12-24 21-02-51" src="https://github.com/user-attachments/assets/5be1c94f-38c9-41c7-8110-85e495e2b845" />
 
 
 # KICAD:
